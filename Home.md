@@ -1,1 +1,1 @@
-Welcome to the jgit-testing-repo wiki!
+[Weekly report status](https://github.com/strazhkoe/jgit-testing-repo/wiki/Weekly-status)

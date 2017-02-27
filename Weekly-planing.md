@@ -5,4 +5,4 @@
 <br/>
 
 **February 24, 2017**
-- weekly planing file introduced
+- Weekly planing file introduced

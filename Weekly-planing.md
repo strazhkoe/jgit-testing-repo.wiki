@@ -1,6 +1,14 @@
+**March 17, 2017**
+- Create Welcome Window
+- Clone a group
+
+
+<br/>
+<br/>
+
+
 **March 10, 2017**
 - Create new mockup
-- Create Main Window
 - List all groups
 - Backend for projects 
 

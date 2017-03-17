@@ -1,6 +1,7 @@
-**March 17, 2017**
+**March 24, 2017**
 - Create Welcome Window
 - Clone a group
+- Link login and Welcome window
 
 
 <br/>

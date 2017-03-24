@@ -1,3 +1,8 @@
+**March 31, 2017**
+- Implement buttons (Clone and load) logic
+- Working window
+- commit and push
+
 **March 24, 2017**
 - Create Welcome Window
 - Clone a group
